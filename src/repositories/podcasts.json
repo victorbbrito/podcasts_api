@@ -1,0 +1,26 @@
+[
+    {
+        "podcastName": "Flow",
+        "episode": "CBUM - Flow #319",
+        "videoId": "pQSuQmUfS30",
+        "categories": ["saúde", "esporte", "body builder"]
+    },
+    {  
+        "podcastName": "Flow",
+        "episode": "RICARDINHO ACF + ANDERSON DICK + LUIS DE LEON - Flow #558",
+        "videoId": "P910gFuLq_M",
+        "categories": ["carros", "esporte", "corrida", "gear head"]
+    },
+    {
+        "podcastName": "Flow",
+        "episode": "SGT CASTRO + SGT FAHUR + SGT NANTES - Flow #550",
+        "videoId": "tueyOL4eo78",
+        "categories": ["segurança pública", "legalização", "policia"]
+    },
+    {
+        "podcastName": "Inteligência LTDA",
+        "episode": "SGT CASTRO + SGT FAHUR + SGT NANTES - Flow #550",
+        "videoId": "tueyOL4eo78",
+        "categories": ["segurança pública", "legalização", "policia"]
+    }
+]
